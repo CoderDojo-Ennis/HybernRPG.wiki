@@ -31,7 +31,8 @@ The player can have any combination of components that they desire.
 ***
 #Distribution
 ##World 1
-##World 1
-##World 1
-##World 1
+##World 2
+##World 3
+##World 4
+##World 5
 ***
