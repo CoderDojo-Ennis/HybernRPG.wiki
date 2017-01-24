@@ -1,4 +1,4 @@
-# Home
+# Salutations
 ### Welcome to the rpg wiki!
 Here you will find all the project's files collected together for your leisurely reading.
 The aim of this wiki is to act as a hub for all of our concept designs and artwork. The wiki contains details of what our current outline for the game entails.
