@@ -49,5 +49,8 @@ The player can have any combination of components that they desire.
 * Breathing Gear
 * Fishtail
 * Grappling tool (V2: Pirate hook)
+
 ##World 5
+(None)
+
 ***
