@@ -30,27 +30,27 @@ The player can have any combination of components that they desire.
 
 ***
 #Distribution
-##World 1
+###World 1
 * Diggy tool (V1: Pickaxe)
 * Grappling tool(V1: Grappling hook)
 
-##World 2
+###World 2
 * Shield
 * Wings
 * Snow Shoes
 
-##World 3
+###World 3
 * Arm Cannon
 * Jet Pack
 * Cactus
 * Diggy tool (V2: Drill)
 
-##World 4
+###World 4
 * Breathing Gear
 * Fishtail
 * Grappling tool (V2: Pirate hook)
 
-##World 5
+###World 5
 (None)
 
 ***
