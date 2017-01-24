@@ -32,7 +32,7 @@ The player can have any combination of components that they desire.
 #Distribution
 ##World 1
 * Diggy tool (V1: Pickaxe)
-*Grappling tool(V1: Grappling hook)
+* Grappling tool(V1: Grappling hook)
 
 ##World 2
 * Shield
