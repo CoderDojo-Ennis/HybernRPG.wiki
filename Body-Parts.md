@@ -8,23 +8,23 @@ The player can have any combination of components that they desire.
 
 ***
 # Body Parts
-##Head
+###Head
 * Original head
 * Head of enemy guard (for stealth section)
 
-##Arms
+###Arms
 * Arm cannon
 * Diggy Tool     (V1: Pickaxe, V2: Drill)
 * Grappling tool (V1: Grappling hook, V2: Pirate hook)
 * Shield
 * Wings
 
-##Torso
+###Torso
 * Jetpack
 * Cactus
 * Breathing Gear
 
-##Legs
+###Legs
 * Snow shoes
 * Fishtail
 
