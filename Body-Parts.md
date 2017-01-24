@@ -8,8 +8,8 @@ The player can have any combination of components that they desire.
 
 ***
 ##Head
-*Original head
-*Head of enemy guard (for stealth section)
+* Original head
+* Head of enemy guard (for stealth section)
 
 ##Arms
 * Arm cannon
@@ -24,4 +24,7 @@ The player can have any combination of components that they desire.
 * Breathing Gear
 
 ##Legs
+* Snow shoes
+* Fishtail
+
 ***
