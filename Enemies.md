@@ -1,6 +1,7 @@
 ## WORLD 1
 * Cultist
-* Poor Mining Minors
+* Minor Miners
+* Some lava shark boss fight
 
 ## WORLD 2
 * Knight
@@ -10,6 +11,7 @@
 ## WORLD 3
 * Spaceman
 * Spacewoman
+* Space Pope
 
 ## WORLD 4
 * Pirate
