@@ -5,6 +5,7 @@
 ## WORLD 2
 * Knight
 * Dragon
+* Nuclear mushrooms
 
 ## WORLD 3
 * Spaceman
