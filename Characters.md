@@ -16,6 +16,6 @@ Cultist A - Z
 * Formerly alive
 
 Allie
-* _Totally _not evil
+* _Totally_ not evil
 * Refuses to reveal identity for _completely_ good reasons
 * Trustworthy for the first 20 minutes
