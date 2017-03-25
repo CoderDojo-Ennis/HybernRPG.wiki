@@ -5,13 +5,15 @@
 
 ## WORLD 2
 * Knight
-* Dragon
+* Dragon w/ detachable wings
 * Nuclear mushrooms
 
 ## WORLD 3
 * Spaceman
 * Spacewoman
 * Space Pope
+* Space people?
+* Space robots (not people)
 
 ## WORLD 4
 * Pirate
