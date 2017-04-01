@@ -1,23 +1,24 @@
 ## WORLD 1
 * Cultist
 * Minor Miners
-* Some lava shark boss fight
+* Lava Shark (Boss)
 
 ## WORLD 2
 * Knight
-* Dragon w/ detachable wings
-* Nuclear mushrooms
+* Nuclear mushrooms (Stationary)
+* Dragon (Boss)
 
 ## WORLD 3
 * Spaceman
 * Spacewoman
-* Space Pope
 * Space people?
 * Space robots (not people)
+* ?Space Pope? (Boss)
 
 ## WORLD 4
 * Pirate
 * Dinosaur
+* ?DinoPirateSaur? (Boss)
 
 ## WORLD 5
-* Final Boss
+* Final Boss (Boss)
