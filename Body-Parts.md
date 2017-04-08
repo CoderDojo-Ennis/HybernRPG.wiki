@@ -46,7 +46,7 @@ The player can have any combination of components that they desire.
 
 ###World 4
 * Breathing Gear
-* Fishtail
+* heavy metal body
 
 ###World 5
 (None)
