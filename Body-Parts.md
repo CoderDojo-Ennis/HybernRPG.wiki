@@ -13,7 +13,7 @@ The player can have any combination of components that they desire.
 * Head of enemy guard (for stealth section)
 
 ###Arms
-* Arm cannon
+* Arm cannon+
 * Diggy Tool     (V1: Pickaxe, V2: Drill)
 * Grappling tool (V1: Grappling hook, V2: Pirate hook)
 * Shield
@@ -43,12 +43,10 @@ The player can have any combination of components that they desire.
 * Arm Cannon
 * Jet Pack
 * Cactus
-* Diggy tool (V2: Drill)
 
 ###World 4
 * Breathing Gear
 * Fishtail
-* Grappling tool (V2: Pirate hook)
 
 ###World 5
 (None)
