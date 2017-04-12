@@ -25,7 +25,7 @@ Ida culture
 
 -Since creators are so limited the more advanced civilisations will go to war in order to steal other dimensions creators other one will also find less civilized dimensions and find that dimensions creator to take their power away.
 
-=some creators after discovering their power travel to less civilized dimensions and pose as gods in some dimensions there are 12 way wars between creators to take control of a dimension.
+-some creators after discovering their power travel to less civilized dimensions and pose as gods in some dimensions there are 12 way wars between creators to take control of a dimension.
 
 -other creators form leagues to stop corrupt creators and try pass down creator powers to those who are worthy in their eyes.
 
