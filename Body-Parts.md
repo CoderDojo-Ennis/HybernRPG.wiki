@@ -13,9 +13,9 @@ The player can have any combination of components that they desire.
 * Head of enemy guard (for stealth section)
 
 ###Arms
-* Arm cannon+
-* Diggy Tool     (V1: Pickaxe, V2: Drill)
-* Grappling tool (V1: Grappling hook, V2: Pirate hook)
+* Arm cannon
+* Diggy Tool
+* Grappling tool
 * Shield
 * Wings
 
@@ -31,8 +31,8 @@ The player can have any combination of components that they desire.
 ***
 #Distribution
 ###World 1
-* Diggy tool (V1: Pickaxe)
-* Grappling tool(V1: Grappling hook)
+* Diggy tool
+* Grappling tool
 
 ###World 2
 * Shield
