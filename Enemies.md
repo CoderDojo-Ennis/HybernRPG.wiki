@@ -1,24 +1,26 @@
-## WORLD 1
-* Cultist
+## WORLD 1 - The Mineshaft
+* Cultist (Arm Cannon)
+* Cultist (Laser)
+* Cultist (Some melee weapon)
 * Minor Miners
 * Lava Shark (Boss)
 
-## WORLD 2
+## WORLD 2 - The Kingdom
 * Knight
 * Nuclear mushrooms (Stationary)
 * Dragon (Boss)
 
-## WORLD 3
+## WORLD 3 - The Void (Possibly the limbo between dimensions if Jack wants to work in some consistency)
 * Spaceman
 * Spacewoman
 * Space people?
 * Space robots (not people)
 * ?Space Pope? (Boss)
 
-## WORLD 4
+## WORLD 4 - The Island
 * Pirate
 * Dinosaur
 * ?DinoPirateSaur? (Boss)
 
-## WORLD 5
+## WORLD 5 - ???
 * Final Boss (Boss)
