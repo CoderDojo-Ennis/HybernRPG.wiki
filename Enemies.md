@@ -7,6 +7,8 @@
 
 ## WORLD 2 - The Kingdom
 * Knight
+* Bombat
+* Rocket Boar
 * Nuclear mushrooms (Stationary)
 * Dragon (Boss)
 
