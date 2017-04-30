@@ -20,9 +20,8 @@
 * ?Space Pope? (Boss)
 
 ## WORLD 4 - The Island
-* Pirate
-* Dinosaur
-* ?DinoPirateSaur? (Boss)
+* Pirates (At beginning possibly, before sea monster appears)
+* Seamonster
 
 ## WORLD 5 - ???
 * Final Boss (Boss)
