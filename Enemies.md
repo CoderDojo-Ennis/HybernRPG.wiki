@@ -19,7 +19,7 @@
 
 ## WORLD 4 - The Island
 * dying Pirates 
-* Seamonster
+* clypto the terror of the 8 ponds
 
 ## WORLD 5 - ???
 * conor the divine prick (Boss)
