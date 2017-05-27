@@ -1,27 +1,25 @@
 ## WORLD 1 - The Mineshaft
-* Cultist (Arm Cannon)
-* Cultist (Laser)
-* Cultist (Some melee weapon)
-* Minor Miners
-* Lava Shark (Boss)
+* Cultist bombardier (Arm Cannon)
+* Cultist musket laser sniper(Laser)
+* Cultist initiate (Some melee weapon)
+* Nuclear mushrooms (Stationary)
+* lava sharks?
+* doga the point choker(Boss)
 
 ## WORLD 2 - The Kingdom
-* Knight
+* Knight?
 * Bombat
 * Rocket Boar
-* Nuclear mushrooms (Stationary)
-* Dragon (Boss)
+* Draagon the deadly dragon (Boss)
 
 ## WORLD 3 - The Void (Possibly the limbo between dimensions if Jack wants to work in some consistency)
-* Spaceman
-* Spacewoman
-* Space people?
-* Space robots (not people)
-* ?Space Pope? (Boss)
+* space marine
+* flame thrower?
+* space pope (Boss)
 
 ## WORLD 4 - The Island
-* Pirates (At beginning possibly, before sea monster appears)
+* dying Pirates 
 * Seamonster
 
 ## WORLD 5 - ???
-* Final Boss (Boss)
+* conor the divine prick (Boss)
