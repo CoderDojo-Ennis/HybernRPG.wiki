@@ -14,9 +14,3 @@ The player has several ways of dealing damage to others.
 ## Enemies
 Dealt with in the enemies section on the wiki in greater detail, but here will provide an overview.
 The player has only 8HP in total and enemies have three general attacks programmed to get rid of it.
-
-Melee: Your basic run up close and stab/slash/slap. Melee foes are usually fast.
-
-Projectile: Like the arm cannon, attacks can curve and hit you over objects. Projectile foes are usually middling.
-
-Laser: A beam shot in a straight line at the player. Used at long range and deals high damage.
