@@ -1,53 +1,44 @@
-#Introduction
+# Introduction
 The main character has the ability to swap out their body parts for new ones, which are acquired throughout the game.
-The body parts are divided into four categories.
-
-Head, arms, torso, feet.
+The body parts are divided into three categories.
 
 The player can have any combination of components that they desire.
 
 ***
 # Body Parts
-###Head
+### Head
 * Original head
-* Head of enemy guard (for stealth section)
+* Heads of slain enemies (aesthetic purposes)
 
-###Arms
+### Arms
 * Arm cannon
-* Diggy Tool
-* Grappling tool
+* Pickaxes
+* Grappling Hook
 * Shield
-* Wings
 
-###Torso
+### Torso
 * Jetpack
 * Cactus
-* Breathing Gear
-
-###Legs
-* Snow shoes
-* Fishtail
+* Heavy torso
 
 ***
-#Distribution
-###World 1
-* Diggy tool
+# Distribution
+### World 1
+* Pickaxes
 * Grappling tool
 
-###World 2
+### World 2
 * Shield
-* Wings
-* Snow Shoes
 
-###World 3
+### World 3
 * Arm Cannon
 * Jet Pack
 * Cactus
 
-###World 4
-* Breathing Gear
+### World 4
+* Heavy Torso
 
-###World 5
+### World 5
 (None)
 
 ***
