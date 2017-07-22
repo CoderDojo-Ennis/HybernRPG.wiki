@@ -7,3 +7,7 @@ http://freesound.org/people/InspectorJ/sounds/352103/
 Another Splash sound effect
 "water_splash.wav" by soundscalpel.com of Freesound.org
 http://freesound.org/people/soundscalpel.com/sounds/110393/
+
+Laser Cultist sound effect
+"Laser Gun" by Dpoggioli of Freesound.org
+http://freesound.org/people/Dpoggioli/sounds/196914/
