@@ -1,8 +1,0 @@
-Name Creon(subject to change)
-
--Story
-first met act 1 world 2, creon explains the basics of inter dimensional travel to the player and reveals that he is a creator, and he says that he feels bad about the players situation with their dog and offers to help the player via letting the player jump between dimensions to follow the cult, this results in him briefing the player about the dimension they're about to go into at the start of each world.
-At the end of the game Creon reveals that he was actually the leader of the cult and he says that he didn't realize that the dog you were trying to rescue was the same as the one his cult was tracking down, he also reveals that the reason he wants your dog is the dog can some how give a creator the power to take another creators power without dying and that to get this ability your dog has to die the player has to make the choice to either leave the dog or attack creon initiating the final boss fight in which case the player dies during the final boss.
-
--Why creon set up the cult as a fighting force to suppress the factions fighting over dimensions he did this by going to an unadvanced dimension posing as a god and giving them advanced tech such as the body mod kit.
-there was only one problem he couldn't decrease the amount of creators,The things that started this conflict in the first place until he discovered the legend about a creator who could steal other creators powers without dying and that he transferred his powers into a line of dogs so creon orders the dog to be found so he can start his quest to kill all creators.     
