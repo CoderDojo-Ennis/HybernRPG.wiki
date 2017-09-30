@@ -11,3 +11,9 @@ http://freesound.org/people/soundscalpel.com/sounds/110393/
 Laser Cultist sound effect
 "Laser Gun" by Dpoggioli of Freesound.org
 http://freesound.org/people/Dpoggioli/sounds/196914/
+
+"Grenade Sound" by Mike Koenig
+http://soundbible.com/1151-Grenade.html
+
+"Warning Siren" by snottyboy
+http://soundbible.com/1355-Warning-Siren.html
