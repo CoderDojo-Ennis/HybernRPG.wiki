@@ -1,16 +1,11 @@
 # Introduction
 The main character has the ability to swap out their body parts for new ones, which are acquired throughout the game.
-The body parts are divided into three categories.
-
-The player can have any combination of components that they desire.
 
 ***
 # Body Parts
-### Head
-* Original head
-* Heads of slain enemies (aesthetic purposes)
 
 ### Arms
+* Normal arms
 * Arm cannon
 * Pickaxes
 * Grappling Hook
@@ -18,27 +13,24 @@ The player can have any combination of components that they desire.
 
 ### Torso
 * Jetpack
-* Cactus
-* Heavy torso
 
 ***
 # Distribution
-### World 1
+##Which scene do the body parts appear in?
+### World1-scene1
 * Pickaxes
-* Grappling tool
 
-### World 2
+### GrapplingHookLevel
+* Grappling Hook
+
+### ShieldLevel
 * Shield
 
-### World 3
-* Arm Cannon
-* Jet Pack
-* Cactus
+### ShootyTime
+* Arm Cannons
 
-### World 4
-* Heavy Torso
+### actual star wreckin
+* Jetpack
 
-### World 5
-(None)
 
 ***
