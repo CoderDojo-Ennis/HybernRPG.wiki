@@ -21,3 +21,7 @@ http://soundbible.com/1355-Warning-Siren.html
 Chain on dog's cage
 "Chain Loading Bay Door" by mmaruska of Freesound.org
 http://freesound.org/people/mmaruska/sounds/241108/
+
+"Uber cultist impact"
+"Impact" by Metzik of Freesound.org
+https://freesound.org/people/Metzik/sounds/387539/
